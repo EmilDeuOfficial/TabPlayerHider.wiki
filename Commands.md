@@ -1,6 +1,6 @@
 # Commands
 
-Main command: `/tabplayerhide` — alias: `/tph`
+Main command: `/tabplayerhide` - alias: `/tph`
 
 Permission required for all subcommands: `tabplayerhider.admin` (default: op)
 
@@ -32,7 +32,7 @@ Enables the plugin globally. All players in the `hidden-players` list disappear 
 
 ## `/tph off`
 
-Disables the plugin globally. All hidden players reappear in the tab list. The `hidden-players` list is preserved — running `/tph on` again re-hides them.
+Disables the plugin globally. All hidden players reappear in the tab list. The `hidden-players` list is preserved - running `/tph on` again re-hides them.
 
 ```
 /tph off

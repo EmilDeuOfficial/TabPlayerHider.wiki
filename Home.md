@@ -20,8 +20,8 @@ TabPlayerHider is a lightweight Paper plugin that hides specific players from ev
 1. Drop `TabPlayerHider_1.0_1.21.jar` into your `plugins/` folder
 2. Start (or restart) the server
 3. Add your bot names to `plugins/TabPlayerHider/config.yml` under `hidden-players`
-4. Run `/tph reload` — or use `/tph hide <BotName>` in-game
-5. Done — bots disappear from the tab list for all online players
+4. Run `/tph reload` - or use `/tph hide <BotName>` in-game
+5. Done - bots disappear from the tab list for all online players
 
 ---
 

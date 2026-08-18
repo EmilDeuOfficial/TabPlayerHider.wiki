@@ -6,7 +6,7 @@ Yes. TabPlayerHider only removes players from the tab list. Their skin, nametag,
 
 ---
 
-### Bots reappear in the tab list after changing dimension — is that a bug?
+### Bots reappear in the tab list after changing dimension - is that a bug?
 
 This was a known issue that is now fixed. The plugin uses two layers:
 
@@ -58,7 +58,7 @@ Yes. The plugin doesn't care whether the hidden player is human or a bot. Any pl
 
 ### Can hidden players see themselves in their own tab list?
 
-Hidden players do not see themselves as missing — their own client shows them normally. The hiding only affects how they appear to **other** clients.
+Hidden players do not see themselves as missing - their own client shows them normally. The hiding only affects how they appear to **other** clients.
 
 ---
 
